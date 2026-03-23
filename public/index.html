@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>YTB Watcher</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>YTB Watcher</h1>
+      <button id="btn-favorites" title="Favorites">&#9733;</button>
+    </header>
+    <main id="main">
+      <form id="search-form" class="search-bar">
+        <input id="search-input" type="text" placeholder="Search YouTube creators..." autocomplete="off">
+        <select id="filter-lang" title="Language">
+          <option value="">All languages</option>
+          <option value="en" selected>English</option>
+          <option value="fr">Fran&#231;ais</option>
+          <option value="es">Espa&#241;ol</option>
+          <option value="de">Deutsch</option>
+          <option value="pt">Portugu&#234;s</option>
+          <option value="ja">&#26085;&#26412;&#35486;</option>
+          <option value="ko">&#54620;&#44397;&#50612;</option>
+          <option value="hi">Hindi</option>
+          <option value="ru">&#1056;&#1091;&#1089;&#1089;&#1082;&#1080;&#1081;</option>
+        </select>
+        <input id="filter-views" type="number" placeholder="Min views" min="0" step="1000" value="15000">
+        <button type="submit">Search</button>
+      </form>
+      <div id="grid" class="video-grid"></div>
+      <div id="loading" class="loading">Loading...</div>
+      <div class="grid-footer">
+        <button id="btn-next" class="btn-next">Next &#8594;</button>
+      </div>
+    </main>
+    <!-- Favorites panel -->
+    <aside id="favorites-panel" class="panel hidden">
+      <div class="panel-header">
+        <h2>Favorites</h2>
+        <button id="btn-close-favorites">&#10005;</button>
+      </div>
+      <div id="favorites-grid" class="favorites-grid"></div>
+    </aside>
+  </div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
